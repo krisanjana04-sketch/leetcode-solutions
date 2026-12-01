@@ -141,6 +141,7 @@ My LeetCode solutions and DSA practice
 | [0509-fibonacci-number](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1140-stone-game-ii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1927-sum-game](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1927-sum-game) |
@@ -232,6 +233,7 @@ My LeetCode solutions and DSA practice
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Linked List
@@ -404,6 +406,7 @@ My LeetCode solutions and DSA practice
 | [0268-missing-number](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -536,4 +539,24 @@ My LeetCode solutions and DSA practice
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
