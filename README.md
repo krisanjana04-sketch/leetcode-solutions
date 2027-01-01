@@ -423,6 +423,7 @@ My LeetCode solutions and DSA practice
 | [0069-sqrtx](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0240-search-a-2d-matrix-ii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -581,4 +582,8 @@ My LeetCode solutions and DSA practice
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/krisanjana04-sketch/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
